@@ -70,7 +70,7 @@
     "prismjs": "^1.30.0",
     "react": "19.3.0",
     "react-dom": "19.3.0",
-    "react-router": "^7.15.1",
+    "react-router": "^7.18.5",
     "socket.io-client": "^4.8.3",
     "yaml": "^1.10.3"
   }
